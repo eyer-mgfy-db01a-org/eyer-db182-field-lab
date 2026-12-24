@@ -5,7 +5,6 @@ queue_rules:
       - label = db182-a
     merge_conditions:
       - check-success = db182-gate
-    merge_bot_account: eyer-mgfy-db01a
   - name: db182b
     queue_conditions:
       - base = main
